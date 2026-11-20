@@ -1,4 +1,4 @@
-## ✩ "𝓒𝓸𝓶𝓮 𝔀𝓲𝓽𝓱 𝓶𝓮, 𝓔𝓷𝓭𝓶𝓲𝓷."
+## ✩ "𝓑𝓸𝔀 𝓑𝓮𝓯𝓸𝓻𝓮 𝓜𝓮."
 
 <p align="center" width="100%">
     <img src="https://komarev.com/ghpvc/?username=MIKALJI&style=for-the-badge&label=❀.ೃ࿔&color=687CD2"> 
@@ -8,7 +8,7 @@
  <image src="https://github.com/user-attachments/assets/de301632-7e0f-4e73-9425-fdad0a73dd40">
 </p>
 
-> *"This is how you'll trust me."*
+> *"They Favored You more than I."*
      
 <p align="center">
 ⋆｡°✩
@@ -29,7 +29,7 @@
 <p align="center">
  <img src="https://github.com/user-attachments/assets/f56c1a25-e1e5-498a-8b71-a9f8e476f2dd" />
 
- > *"It shall confound you, then you shall return to me."*
+ > *"Empty Promises."*
 
 ## ✩ **𝓒𝓱𝓪𝓻𝓪𝓬𝓽𝓮𝓻 𝓵𝓲𝓼𝓽, 𝓮𝓬𝓽.**
 * I heavily Kin Nico di Angelo, Dan Heng, Ardashir, and Liu Xiao.
@@ -57,7 +57,7 @@
  <image src="https://github.com/user-attachments/assets/647cd482-0729-449a-ace3-ec84e62311a6" />
 
 
-> *“I remain faithful, that all dying Universes rely upon your arbitration for survival.”*
+> *“Choose me.”*
 
 <p align="center">
 ⋆｡°✩
@@ -75,7 +75,7 @@
 <p align="center">
  <img src="https://github.com/user-attachments/assets/caab8398-7db4-4dbf-bd9a-4470a148d6e0"/>
 
-> *"Deeply I grieve, as I witness how you wallow in misunderstandings and wither away.”*
+> *"Let’s end this hunt, Camille.”*
 
 <p align="center">
 ⋆｡°✩
@@ -104,7 +104,7 @@
 <p align="center">
  <image src="https://github.com/user-attachments/assets/ac732301-6166-4a6e-8d6b-96cba54c0dd1">
 
-> *“The final Lord I served."*
+> *“It wasn’t just a music box."*
 
 <p align="center">
 ⋆｡°✩
